@@ -1,4 +1,3 @@
-![image](https://github.com/user-attachments/assets/7e73921e-4ae4-4d06-94fc-d4904d99ddb1)
 
 ![image](https://github.com/user-attachments/assets/fd111889-987e-48ab-9c90-2b100ce98be2)
 
