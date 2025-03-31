@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/fd111889-987e-48ab-9c90-2b100ce98be2)
 
-![image](https://github.com/user-attachments/assets/2e15327a-d499-4850-ab87-953a8ae963ca)
+![image](https://github.com/user-attachments/assets/4c08645a-6a98-40cd-a125-ed5ac5cd260b)
 
 ![Imagem do WhatsApp de 2025-03-18 à(s) 23 51 33_0752c631](https://github.com/user-attachments/assets/ee88e52c-e14f-4d18-9cc6-a4fd1c97f7b1)
 ![Imagem do WhatsApp de 2025-03-19 à(s) 00 19 25_723cd9fe](https://github.com/user-attachments/assets/67a96b9f-1001-4cbc-a61d-0e9c5263afad)
