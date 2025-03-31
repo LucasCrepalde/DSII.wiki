@@ -7,3 +7,4 @@
 ![image](https://github.com/user-attachments/assets/bdb55333-9bbd-47b1-a9d8-04ab508e061f)
 ![WhatsApp Image 2025-02-23 at 23 18 07](https://github.com/user-attachments/assets/ec071f78-61da-4f92-b7f0-a4b6387c0d78)
 
+https://docs.google.com/spreadsheets/d/1Kiw1uVFgoBoz_dnLCd-E7shXT_6IagDjMnRaYmpyKdM/edit?gid=0#gid=0
