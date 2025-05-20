@@ -52,44 +52,5 @@ Padrão aplicado: High Cohesion
 
 Motivo: As classes fazem apenas o que está diretamente ligado ao seu papel. O controlador coordena, o serviço valida e o repositório salva. 
 
-```plantuml
-@startuml  
-
-  
-
-Cliente -> InterfaceChat : enviarMensagem(mensagem)  
-
-  
-
-InterfaceChat -> ControllerChamado : novaMensagem(mensagem, cliente)  
-
-  
-
-ControllerChamado -> ServiceValidacao : validarMensagem(mensagem)  
-
-  
-
-ServiceValidacao --> ControllerChamado : resultadoValidacao  
-
-  
-
-ControllerChamado -> Chamado : criar(mensagem, cliente)  
-
-  
-
-ControllerChamado -> RepositorioChamados : salvar(chamado)  
-
-  
-
-RepositorioChamados --> ControllerChamado : sucesso  
-
-  
-
-ControllerChamado --> InterfaceChat : notificarCliente(sucesso)  
-
-  
-
-@enduml 
-
-
-```
+# Diagrama
+![Diagrama UML](https://www.plantuml.com/plantuml/uml/bPAzQiKm38Nt-nGURw7t1JgK2vawT6cXkr2KLc1RHLBy_BL9cb3o0nsCXJZdyn7otHpKnnH3k5pQwI9JTWgtv_1IRnq0gVi23q-1Sc7GLye6dvIkQIuUVgr_z0tGINQL64bh9q4l5PAbm0Rn671wTc5jh8ttJbeOwGCYzu3GSANLPw4sdjj1C2KRezTwbPvbMOse3FhVKTxeMunTb6NkMaKPn59PE7KMmfxuQ0mRaSpEikziDelpm0WwR_ywKTO4Tyfz-oG_)
