@@ -1,4 +1,6 @@
-![image](https://github.com/user-attachments/assets/4dbb782c-2f79-486a-bb44-4a70134f16d2)
+
+![image](https://github.com/user-attachments/assets/46ae9eac-e855-4c6f-aabc-5794814ed95e)
+
 
 Cliente e IEnvioMensagem
 Motivo: O cliente (ator externo) precisa enviar mensagens para iniciar ou responder a chamados
