@@ -26,11 +26,11 @@ ifaceChamadoOps e ifacePersistencia
 Motivo: O controller precisa persistir os chamados após processamento
 Responsabilidade: Armazenamento e recuperação de dados
 
-ifacePersistencia → Chamado
+ifacePersistencia e Chamado
 Motivo: O repository manipula a entidade Chamado para persistência
 Responsabilidade: Converter objetos em registros de banco de dados
 
-ifaceChamadoOps → ifaceIntegracao
+ifaceChamadoOps e ifaceIntegracao
 Motivo: O controller pode precisar sincronizar chamados com sistemas externos
 Responsabilidade: Manter consistência entre sistemas
 
