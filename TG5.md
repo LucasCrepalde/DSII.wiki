@@ -43,11 +43,3 @@ Responsabilidade: Abstrair o acesso ao banco de dados
 GestaoTarefas .. ifaceIntegracao
 Motivo: O sistema externo implementa o contrato de integração
 Responsabilidade: Permitir interoperabilidade entre sistemas
-
-Fluxo de Dependências Justificado:
-As setas seguem o princípio de dependência em arquitetura limpa: componentes de nível mais alto (como Controller) dependem de abstrações (interfaces), enquanto detalhes de implementação (como Repository) estão em níveis mais baixos.
-A direção das dependências foi planejada para:
--Minimizar acoplamento
--Maximizar coesão
--Permitir substituição de implementações
--Facilitar testes unitários
