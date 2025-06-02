@@ -1,26 +1,26 @@
 ![image](https://github.com/user-attachments/assets/4dbb782c-2f79-486a-bb44-4a70134f16d2)
 
-Cliente → IEnvioMensagem
+Cliente e IEnvioMensagem
 Motivo: O cliente (ator externo) precisa enviar mensagens para iniciar ou responder a chamados
 Responsabilidade: Envio das informações do problema/solicitação
 
-IExibicaoChat → Cliente
+IExibicaoChat e Cliente
 Motivo: O sistema precisa mostrar o histórico de mensagens e status do chamado
 Responsabilidade: Feedback visual para o usuário
 
-InterfaceChat .. IEnvioMensagem/IExibicaoChat
+InterfaceChat e IEnvioMensagem/IExibicaoChat
 Motivo: A interface do chat implementa estas interfaces para comunicação bidirecional
 Responsabilidade: Transformar interações do usuário em chamadas de sistema
 
-ifaceChamadoOps )-- Controller
+ifaceChamadoOps e Controller
 Motivo: O controller fornece as operações de chamado para outros componentes
 Responsabilidade: Expor a API de gerenciamento de chamados
 
-ifaceChamadoOps → ifaceValidacao
+ifaceChamadoOps e ifaceValidacao
 Motivo: O controller delega validações para o service especializado
 Responsabilidade: Garantir integridade dos dados antes do processamento
 
-ifaceChamadoOps → ifacePersistencia
+ifaceChamadoOps e ifacePersistencia
 Motivo: O controller precisa persistir os chamados após processamento
 Responsabilidade: Armazenamento e recuperação de dados
 
@@ -32,14 +32,14 @@ ifaceChamadoOps → ifaceIntegracao
 Motivo: O controller pode precisar sincronizar chamados com sistemas externos
 Responsabilidade: Manter consistência entre sistemas
 
-Service .. ifaceValidacao
+Service e ifaceValidacao
 Motivo: O service implementa contratos de validação específicos
 Responsabilidade: Centralizar regras de validação complexas
 
-Repository .. ifacePersistencia
+Repository e ifacePersistencia
 Motivo: O repository implementa operações de CRUD padronizadas
 Responsabilidade: Abstrair o acesso ao banco de dados
 
-GestaoTarefas .. ifaceIntegracao
+GestaoTarefas e ifaceIntegracao
 Motivo: O sistema externo implementa o contrato de integração
 Responsabilidade: Permitir interoperabilidade entre sistemas
