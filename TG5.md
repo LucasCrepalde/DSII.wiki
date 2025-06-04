@@ -11,9 +11,7 @@ A DataAccessLayer é responsável por lidar com o banco de dados. Ela oferece m�
 
 o Database armazena todas as informações do sistema de forma persistente, como usuários, mensagens, chamados e templates.
 
-Obs: Professor, infelizmente o platinum nao deixa colocar o simbolo de dependencia corretamente
-.
-
+Obs: Professor, infelizmente o platinum nao deixa colocar o simbolo de dependencia corretamente, mas considere ele para as linhas que não estao entrando em contato com o circulo, muito obrigado !
 
 
 
