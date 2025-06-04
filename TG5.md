@@ -1,5 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/ebd4db16-e571-465e-ad84-7bc20a3bb9e4)
+![image](https://github.com/user-attachments/assets/c57b911d-6bbd-49b1-a9ec-b2a8b5793295)
 
 
 * **ClientApp (Aplicação Cliente):**
